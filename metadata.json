@@ -1,0 +1,6 @@
+{
+  "name": "SUSHRUTA",
+  "description": "Human intelligence and mental fitness AI desktop agent for emotional awareness, personal understanding, and human connection.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

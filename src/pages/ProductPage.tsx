@@ -222,7 +222,7 @@ export function ProductPage({ isDark, onDarkChange }: ProductPageProps) {
                   onClick={() => setIsAgentOpen(true)}
                   className="bg-[#1450D8] hover:bg-[#1142B5] text-white font-sans font-medium text-[14px] sm:text-[15px] tracking-tight px-5 sm:px-6 h-11 rounded-[2px] transition-colors duration-150 whitespace-nowrap shrink-0 cursor-pointer inline-flex items-center gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1450D8]"
                 >
-                  <span>Open Sushruta</span>
+                  <span>Open Sushruta Agent</span>
                   <ArrowUpRight className="w-4 h-4" />
                 </button>
 
@@ -584,7 +584,7 @@ export function ProductPage({ isDark, onDarkChange }: ProductPageProps) {
                 onClick={() => setIsAgentOpen(true)}
                 className="bg-[#1450D8] hover:bg-[#1142B5] text-white font-sans font-medium text-[14px] sm:text-[15px] tracking-tight px-6 sm:px-7 h-11 rounded-[2px] transition-colors duration-150 cursor-pointer inline-flex items-center gap-2 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#1450D8]"
               >
-                <span>Open Sushruta</span>
+                <span>Open Sushruta Agent</span>
                 <ArrowUpRight className="w-4 h-4" />
               </button>
 

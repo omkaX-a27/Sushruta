@@ -1,0 +1,3 @@
+# CPU-first speech recognition runtime (MIT License, bundled PyAV + CTranslate2 INT8)
+# Does NOT require PyTorch or system ffmpeg binaries on Windows.
+faster-whisper>=1.1.0,<2.0.0
